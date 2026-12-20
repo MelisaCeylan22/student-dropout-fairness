@@ -1,0 +1,6 @@
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+/.env
+/IEEE_Yapay_Zeka_Etigi_Raporu.pdf
