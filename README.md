@@ -17,7 +17,7 @@ Her iki analizde SHAP ile değişkenlerin tahminlere katkısı incelenir. Fairle
 - UCI test kümesinde cinsiyet değişkeni çıkarıldığında fırsat eşitliği farkı `0,0211`'den `0,0004`'e düştü. Eşik ayarlaması, karşılaştırılan dört model içinde en düşük demografik parite farkını (`0,1619`) verdi. [UCI adalet tablosu](results/final_test/fairness.csv)
 - OULAD'da iki modelin doğruluğu yaklaşık `%70,7` olsa da çekilen öğrenciler için duyarlılık `%11,1–11,8` aralığında kaldı. [OULAD performans tablosu](results/oulad/performance.csv)
 
-Grafikler ve ayrıntılı CSV çıktıları [`results/`](results/) klasöründe yer alır. [Proje raporunu (PDF)](Yapay_Zeka_Etigi_Raporu.pdf) okuyabilirsiniz.
+Grafikler ve ayrıntılı CSV çıktıları [`results/`](results/) klasöründe yer alır. [Proje raporunu (PDF)](IEEE_rapor.pdf) okuyabilirsiniz.
 
 ## Çalıştırma
 
